@@ -1,0 +1,45 @@
+/* Base styles */
+:root {
+    --deep-purple: #2D1B69;
+    --soft-yellow: #FFFDE7;
+    --muted-orange: #FF8A65;
+    --typhoon-silver: #E0E0E0;
+    --fresh-green: #81C784;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #0c0a1d;
+    color: #ffffff;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Outfit', sans-serif;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0c0a1d;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2D1B69;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #FF8A65;
+}
